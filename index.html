@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>보석 암시장 게임 - 데블스 플랜 시즌3 보석 암시장 해보기 | 무료 온라인 카드 게임</title>
+<meta name="description" content="넷플릭스 데블스 플랜 시즌3 '보석 암시장' 규칙을 바탕으로 만든 비공식 팬 게임. 카드를 바꿔 구매자 칸의 보석을 쥐고 마니또 곱셈을 이겨 보세요. 성격이 다른 컴퓨터 3~8명과 무료 대결, 랭킹까지.">
+<meta name="keywords" content="보석 암시장, 데블스 플랜 시즌3, 데블스 플랜 데드 어게인, 보석 암시장 규칙, 보석 암시장 게임, 마니또 게임, 카드 교환 게임, 무료 온라인, 랭킹">
+<link rel="canonical" href="https://hoony8355.github.io/gem-market/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="보석 암시장 - 데블스 플랜 시즌3 보석 암시장 게임, 무료 온라인">
+<meta property="og:description" content="카드를 바꿔 구매자 칸의 보석을 쥐고 폭탄은 떠넘기고 마니또 곱셈까지! 컴퓨터 3~8명과 대결하고 랭킹에 올리세요.">
+<meta property="og:url" content="https://hoony8355.github.io/gem-market/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="보석 암시장">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://hoony8355.github.io/gem-market/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#2b3a8f">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="보석 암시장 - 데블스 플랜 시즌3 보석 암시장 게임, 무료 온라인">
+<meta name="twitter:description" content="카드를 바꿔 구매자 칸의 보석을 쥐고 폭탄은 떠넘기고 마니또 곱셈까지! 컴퓨터 3~8명과 대결하고 랭킹에 올리세요.">
+<meta name="twitter:image" content="https://hoony8355.github.io/gem-market/og.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"보석 암시장","alternateName":["보석 암시장 게임","데블스 플랜 시즌3 보석 암시장"],"description":"넷플릭스 데블스 플랜 시즌3 '보석 암시장' 규칙을 바탕으로 만든 비공식 팬 게임. 카드를 바꿔 구매자 칸의 보석을 쥐고 마니또 곱셈을 이겨 보세요. 성격이 다른 컴퓨터 3~8명과 무료 대결, 랭킹까지.","url":"https://hoony8355.github.io/gem-market/","inLanguage":"ko","applicationCategory":"GameApplication","genre":["카드 게임","심리 게임","두뇌 게임"],"operatingSystem":"Web","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"보석 암시장은 데블스 플랜 시즌3의 어떤 게임인가요?","acceptedAnswer":{"@type":"Answer","text":"넷플릭스 「데블스 플랜: 데드 어게인」(시즌3) 3일차 메인 매치에 나온 카드 교환 게임입니다. 카드 13장(보석 11장, 폭탄 2장)을 한 장씩 쥐고 두 바퀴 교환한 뒤, 구매자 칸에 놓인 보석과 같은 종류를 든 사람이 점수를 얻습니다. 이 사이트는 그 규칙을 바탕으로 만든 비공식 팬 게임이며 방송 화면이나 출연자 정보는 쓰지 않았습니다."}},{"@type":"Question","name":"카드는 몇 장이고 어떻게 구성되나요?","acceptedAnswer":{"@type":"Answer","text":"총 13장입니다. 다이아몬드 5·6, 금 4·5, 은 2·3·4, 동 1·1·2·2의 보석 11장과 −6, −4 폭탄 2장이에요. 라운드마다 플레이어에게 한 장씩 나누고 남은 카드 중 3장은 구매자 칸에, 1장은 휴지통에 놓습니다."}},{"@type":"Question","name":"점수는 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"교환이 끝나고 카드를 공개했을 때 내 보석과 같은 종류가 구매자 칸에 있으면 내 카드 숫자만큼 승점을 얻습니다. 같은 종류가 구매자 칸에 여러 장이면 숫자 × 장수입니다. 예를 들어 은 4를 들고 구매자 칸에 은이 2장이면 8점이에요. 다이아몬드로 점수를 내면 피스도 1개를 받고, 폭탄을 들고 있으면 적힌 만큼 감점됩니다."}},{"@type":"Question","name":"마니또 곱셈은 어떻게 작동하나요?","acceptedAnswer":{"@type":"Answer","text":"모두에게 마니또가 있고, 최종 승점은 내 승점 × 내 마니또의 승점입니다. 나는 내가 누구의 마니또인지(내 점수가 누구에게 곱해지는지)는 알지만 누가 내 마니또인지는 모릅니다. 마니또의 승점이 음수면 내 점수가 크게 깎이고, 둘 다 음수면 곱이 양수가 됩니다."}},{"@type":"Question","name":"폭탄 카드는 어떻게 다루나요?","acceptedAnswer":{"@type":"Answer","text":"폭탄을 든 사람은 반드시 다른 플레이어와 교환해야 하고 구매자 칸이나 휴지통과는 바꿀 수 없습니다. 내 폭탄을 다른 사람이 자기 차례에 가져가면 나는 즉시 +3점을 받아요. 다음 라운드 선 플레이어는 −6 폭탄을 든 사람이고, 없으면 −4 폭탄을 든 사람, 둘 다 아무도 없으면 선이 그대로입니다."}},{"@type":"Question","name":"피스는 어디에 쓰나요?","acceptedAnswer":{"@type":"Answer","text":"시작할 때 모두 피스 3개를 갖고, 1라운드 선 플레이어를 정하는 비공개 경매에 걸 수 있습니다. 낙찰자만 건 피스를 잃어요. 또 게임 중 한 번, 피스 1개를 내고 구매자 칸이나 휴지통의 카드 한 장을 몰래 확인할 수 있습니다. 다이아몬드로 점수를 내면 피스를 1개 얻습니다."}},{"@type":"Question","name":"9명보다 적게 하면 카드는 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"플레이어 수에 4를 더한 장수만 사용합니다. 폭탄 2장은 항상 넣고 낮은 보석(동 1, 1, 2, 2, 은 2, 은 3, 은 4 순서)부터 뺍니다. 예를 들어 4명이면 다이아몬드 5·6, 금 4·5, 은 3·4, 폭탄 −6·−4의 8장으로 하고, 6명이면 동 2장과 은 2, 3, 4가 들어갑니다."}},{"@type":"Question","name":"컴퓨터 상대는 어떻게 움직이나요?","acceptedAnswer":{"@type":"Answer","text":"판마다 여덟 가지 성격 중 무작위로 뽑힙니다. 컴퓨터는 자기가 직접 본 카드와 모두에게 보이는 교환 기록만 알고, 아직 모르는 카드는 남은 카드 중에서 가능한 경우를 여러 번 뽑아 기대 점수를 계산해 교환 대상을 고릅니다. 성격에 따라 폭탄을 넘기는 대상, 위험을 감수하는 정도, 정보를 모으는 습관이 달라지고 난이도가 높을수록 추적이 정확합니다."}},{"@type":"Question","name":"랭킹 점수는 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"(최종 승점이 0보다 클 때의 승점 + 순위 보너스) × 난이도 배수입니다. 순위 보너스는 (인원 − 내 순위) × 10점에 1위는 30점을 더하고, 배수는 쉬움 1, 보통 1.5, 어려움 2입니다. 1~3위를 연속으로 하면 2연속부터 10점씩, 최대 50점의 보너스가 붙으며 결과는 오늘·이번 주·전체 랭킹에 닉네임으로 기록됩니다."}},{"@type":"Question","name":"기록과 개인정보는 어떻게 저장되나요?","acceptedAnswer":{"@type":"Answer","text":"플레이 횟수, 최고 점수, 연속 기록은 내 브라우저에만 저장됩니다. 랭킹에는 직접 입력한 닉네임과 점수만 공개로 저장되며 이름이나 연락처 같은 개인정보는 받지 않습니다."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://hoony8355.github.io/"},{"@type":"ListItem","position":2,"name":"보석 암시장","item":"https://hoony8355.github.io/gem-market/"}]}]}</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8240152082486968" crossorigin="anonymous"></script>
+<script src="https://hoony8355.github.io/site-hub/hubkit.js"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H78FYYLN2B"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+gtag('js',new Date());gtag('config','G-H78FYYLN2B');
+</script>
+<style>
+:root{--bg:#f6f4fb;--fg:#1d1a2b;--card:#fff;--line:#ddd6ef;--accent:#6d3fd1;--muted:#6f6a85}
+body.dark{--bg:#100d1b;--fg:#efeaff;--card:#1b1730;--line:#352d57;--accent:#a98bff;--muted:#a49ec0}
+*{box-sizing:border-box}
+html{overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:'Segoe UI','Apple SD Gothic Neo','Malgun Gothic',sans-serif;line-height:1.65;transition:background .25s,color .25s;overflow-x:hidden}
+header,main,footer{max-width:720px;margin:0 auto;padding:0 14px}
+header{display:flex;align-items:center;justify-content:space-between;padding-top:14px;gap:8px}
+h1{font-size:1.28rem;margin:0;line-height:1.3}
+h2{font-size:1.2rem;margin:2rem 0 .5rem}
+h3{font-size:1.02rem;margin:1.2rem 0 .3rem}
+.sub{color:var(--muted);margin:.2rem 0 .8rem;font-size:.9rem}
+button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:10px;padding:.45rem .8rem;touch-action:manipulation}
+button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:700}
+body.dark button.primary{color:#150d2e}
+button:disabled{opacity:.45;cursor:default}
+#game{width:min(100%,460px);margin:0 auto}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:.5rem 0;min-height:28px;font-weight:700;font-size:.88rem}
+#felt{background:radial-gradient(circle at 50% 10%,#2b3a8f,#141a45 70%);border-radius:16px;padding:8px;border:2px solid rgba(0,0,0,.3);color:#f1eeff;min-height:300px}
+#seats{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.seat{display:flex;gap:5px;align-items:center;padding:4px;border-radius:10px;background:rgba(255,255,255,.08);border:2px solid transparent;cursor:default;min-width:0;position:relative}
+.seat .si{min-width:0;line-height:1.2}
+.seat .nm{font-size:.74rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.seat .nm i{display:block;font-style:normal;font-weight:400;font-size:.62rem;opacity:.75}
+.seat .sc{font-size:.68rem;opacity:.9;white-space:nowrap}
+.seat.me{border-color:#ffd54a}
+.dlr{background:#ffd54a;color:#2a2200;border-radius:6px;padding:0 4px;font-size:.62rem}
+.seat.act{background:rgba(255,213,74,.25);box-shadow:0 0 0 2px #ffd54a}
+.seat.sel,.slot.sel{border-color:#7ee0a8;box-shadow:0 0 0 3px #7ee0a8}
+.seat.tgt::after{content:'🎯';position:absolute;right:2px;top:-4px;font-size:.8rem}
+.seat.flash,.slot.flash{animation:fl .9s}
+@keyframes fl{0%{background:rgba(126,224,168,.6)}100%{}}
+.pk .seat,.pk .slot{cursor:pointer}
+.pk .seat.me{cursor:default}
+.seat.dis,.slot.dis{opacity:.4}
+#center{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 4px 6px;align-items:end}
+.slot{text-align:center;border-radius:10px;border:2px solid transparent;padding:3px;position:relative}
+.slot small{display:block;font-size:.68rem;opacity:.85;margin-top:2px}
+.slot.trash{opacity:.95}
+.cw{width:var(--w,34px);flex:none}
+.slot .cw{--w:100%;margin:0 auto;max-width:62px}
+.cd{aspect-ratio:5/7;container-type:inline-size;border-radius:8%/6%;position:relative;overflow:hidden;border:1px solid rgba(0,0,0,.25);width:100%}
+.cd.back{background:repeating-linear-gradient(45deg,#4a2f9a 0 5px,#6a46c8 5px 10px);border:2px solid #fff}
+.cd.back b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:44cqw}
+.cd.f .ct{position:absolute;top:4%;left:0;right:0;text-align:center;font-size:15cqw;font-weight:700;white-space:nowrap}
+.cd.f .ce{position:absolute;left:0;right:0;top:20%;text-align:center;font-size:42cqw;line-height:1.1}
+.cd.f .cn{position:absolute;left:0;right:0;bottom:4%;text-align:center;font-weight:800;font-size:36cqw;line-height:1}
+.cd.mini .ct{display:none}
+.cd.mini .ce{top:10%}
+.tD{background:linear-gradient(#e6f8ff,#8fd3ff);color:#0b4a73}
+.tG{background:linear-gradient(#fff6cc,#f2c12e);color:#6b4a00}
+.tS{background:linear-gradient(#f5f7fb,#b3bccb);color:#38404d}
+.tC{background:linear-gradient(#f8e5d6,#c98a5b);color:#5a3112}
+.tB{background:linear-gradient(#3c1c2b,#7d1631);color:#ffd9df}
+.kn .cd{box-shadow:0 0 0 2px #7ee0a8}
+#mine{display:flex;gap:10px;align-items:center;margin:8px 0 2px;padding:8px;border-radius:12px;background:rgba(255,255,255,.1)}
+#mine .cw{--w:62px}
+#mine .mt{font-size:.82rem;line-height:1.4}
+#mine .mt b{font-size:.95rem}
+#msg{min-height:3em;text-align:center;font-weight:600;margin:.5rem 0;font-size:.95rem}
+#acts{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:.4rem 0}
+#acts button{padding:.6rem .9rem;font-size:.98rem}
+#log{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.4rem .7rem;font-size:.8rem;color:var(--muted);height:7.2em;overflow-y:auto;margin:.4rem 0}
+#log div{padding:1px 0}
+#intro{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem;margin:.6rem 0;text-align:center}
+#intro p{margin:.2rem 0 .6rem;font-size:.92rem}
+.chips{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:.5rem 0;font-size:.9rem;align-items:center}
+.chips button{padding:.3rem .65rem}.chips button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+body.dark .chips button.on{color:#150d2e}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:50;padding:12px}
+.modal.show{display:flex}
+.modal .box{background:var(--card);border-radius:16px;padding:1.1rem;max-width:440px;width:100%;max-height:92vh;overflow-y:auto;text-align:center}
+.modal .big{font-size:2.8rem;line-height:1.2}
+.stat{display:flex;justify-content:space-around;margin:.8rem 0;font-size:.82rem;gap:4px;text-align:center;flex-wrap:wrap}
+.stat b{display:block;font-size:1.1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin:1rem 0}
+.card ul,.card ol{padding-left:1.2rem;margin:.4rem 0}
+table{border-collapse:collapse;width:100%;font-size:.82rem;margin:.6rem 0}
+th,td{border:1px solid var(--line);padding:.3rem .4rem;text-align:center}
+th{background:rgba(109,63,209,.14)}
+td.l{text-align:left}
+tr.mer td{background:rgba(255,213,74,.22);font-weight:700}
+.tw{overflow-x:auto}
+details{border-bottom:1px solid var(--line);padding:.5rem 0}summary{cursor:pointer;font-weight:600}
+footer{padding:1.5rem 14px 3rem;color:var(--muted);font-size:.86rem;text-align:center}
+footer a{color:var(--muted)}
+.ad{margin:1rem 0;min-height:100px;text-align:center;overflow:hidden}
+#rank{min-height:120px}
+.row3{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:.6rem 0}
+.row3 .cw{--w:54px;text-align:center;font-size:.7rem}
+.tut{font-size:.92rem;text-align:left}
+.tut .row3{align-items:flex-end}
+.dots{display:flex;gap:5px;justify-content:center;margin:.5rem 0}
+.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.dots i.on{background:var(--accent)}
+#shareImg{width:100%;border-radius:12px;border:1px solid var(--line);margin:.4rem 0}
+.pill{display:inline-block;background:rgba(109,63,209,.14);border-radius:999px;padding:0 .6rem;font-size:.78rem;margin:0 2px}
+.pl{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:.5rem 0;font-size:.84rem}
+.pl div{border:1px solid var(--line);border-radius:10px;padding:.35rem .5rem}
+@media(max-width:380px){#seats{gap:4px}.seat .nm{font-size:.68rem}}
+</style>
+</head>
+<body>
+<noscript>이 게임은 자바스크립트가 필요합니다. 브라우저에서 자바스크립트를 켜주세요.</noscript>
+<header>
+  <div><h1>💎 보석 암시장 - 데블스 플랜 시즌3 보석 암시장 게임 무료 온라인</h1><div class="sub">카드를 바꿔 구매자 칸의 보석을 쥐고, 마니또 곱셈까지 이겨 내는 심리 카드 게임 · 비공식 팬 게임</div></div>
+  <button id="darkBtn" aria-label="다크 모드 전환">🌙</button>
+</header>
+<main>
+  <div id="game">
+    <div id="intro">
+      <p id="introTxt"></p>
+      <div class="chips" id="nRow" aria-label="참가 인원"><span>인원</span><button data-n="4" aria-label="4명">4명</button><button data-n="5" aria-label="5명">5명</button><button data-n="6" aria-label="6명">6명</button><button data-n="7" aria-label="7명">7명</button><button data-n="8" aria-label="8명">8명</button><button data-n="9" aria-label="9명 방송과 같은 인원">9명</button></div>
+      <div class="chips" id="dRow" aria-label="컴퓨터 난이도"><span>난이도</span><button data-d="easy" aria-label="쉬움 힌트와 자동 기록">🌱 쉬움</button><button data-d="normal" aria-label="보통">🙂 보통</button><button data-d="hard" aria-label="어려움 기록 없음">🔥 어려움</button></div>
+      <button id="startBtn" class="primary" style="padding:.7rem 2rem;font-size:1.05rem" aria-label="게임 시작">▶ 게임 시작</button>
+      <button id="tutBtn" aria-label="규칙 튜토리얼" style="padding:.7rem 1rem;font-size:1.05rem">📖 규칙 배우기</button>
+      <p class="sub" style="margin:.7rem 0 0">처음이라면 <b>규칙 배우기 → 쉬움 4~5명</b>부터 시작해 보세요.</p>
+    </div>
+    <div id="board" style="display:none">
+      <div class="bar"><div id="hud" aria-live="polite">준비</div><div><button id="fastBtn" aria-label="컴퓨터 진행 빠르게">⏩ 빠르게</button> <button id="quitBtn" aria-label="그만두기">↩</button></div></div>
+      <div id="felt">
+        <div id="seats"></div>
+        <div id="center"></div>
+        <div id="mine"></div>
+      </div>
+      <div id="msg" role="status" aria-live="polite">&nbsp;</div>
+      <div id="acts"></div>
+      <div id="log" aria-label="진행 기록"></div>
+    </div>
+  </div>
+
+  <section id="rank"></section>
+  <section class="card" id="mystats"><h2 style="margin-top:0">📊 내 기록</h2>
+    <div class="stat"><div><b id="stG">0</b>플레이</div><div><b id="stB">-</b>최고 랭킹 점수</div><div><b id="stW">0</b>1위 횟수</div><div><b id="stS">0</b>연속 상위권</div></div>
+    <p class="sub" style="margin:0;text-align:center">랭킹 점수 = (최종 승점(음수는 0) + 순위 보너스) × 난이도 배수. 1~3위를 이어 가면 연속 보너스가 붙어요.</p>
+  </section>
+
+  <div class="ad"><ins class="adsbygoogle" style="display:block;min-height:100px" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+
+  <section class="card">
+    <h2 style="margin-top:0">보석 암시장 게임 방법</h2>
+    <p>이 페이지는 넷플릭스 「데블스 플랜: 데드 어게인」(데블스 플랜 시즌3) 3일차 메인 매치에 나온 보석 암시장 게임 규칙을 바탕으로 한 비공식 팬 게임입니다. 카드 그림과 문구는 모두 이 사이트에서 직접 만들었고, 회원가입이나 설치 없이 브라우저에서 바로 컴퓨터 상대와 한 판을 즐길 수 있어요. 한 판은 3라운드이고, 라운드마다 다음 순서로 흘러갑니다.</p>
+    <ol>
+      <li><b>카드 나누기</b>: 보석 카드 11장과 폭탄 카드 2장을 섞어 모두에게 한 장씩 뒷면으로 나누고, 남은 카드 중 세 장은 가운데 구매자 칸에, 한 장은 휴지통에 둡니다. 시작할 때는 내 카드만 볼 수 있어요.</li>
+      <li><b>두 바퀴 교환</b>: 선 플레이어부터 한 사람씩 다른 플레이어, 구매자 칸, 휴지통 가운데 한 곳과 카드를 바꿉니다. 첫 바퀴가 끝나면 이번에는 거꾸로 한 바퀴를 더 돌아요. 교환은 건너뛸 수 없습니다.</li>
+      <li><b>공개와 계산</b>: 교환이 끝나면 모든 카드를 뒤집습니다. 내 보석과 같은 종류가 구매자 칸에 있으면 내 카드 숫자만큼 승점을 얻고, 같은 종류가 구매자 칸에 여러 장이면 숫자에 장수를 곱합니다. 폭탄을 들고 있으면 적힌 만큼 점수를 잃어요.</li>
+      <li><b>다음 선 플레이어</b>: −6 폭탄을 든 사람이 다음 라운드의 선이 됩니다. 없으면 −4 폭탄을 든 사람, 둘 다 판 위의 빈칸에 있으면 선이 그대로예요.</li>
+      <li><b>마니또 곱셈</b>: 3라운드가 끝나면 내 승점에 내 마니또의 승점을 곱한 값이 최종 승점이 되고, 이 값으로 순위가 정해집니다.</li>
+    </ol>
+    <p>궁금한 규칙이 있으면 위의 <button id="tutBtn2" style="padding:.1rem .5rem">📖 규칙 배우기</button> 튜토리얼을 열어 그림으로 확인해 보세요.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">데블스 플랜 시즌3에서 보석 암시장은 어떻게 쓰였나</h2>
+    <p>「데블스 플랜: 데드 어게인」은 2026년 11월에 공개된 14부작 넷플릭스 서바이벌 시리즈의 세 번째 시즌입니다. 보석 암시장은 3일차에 치러진 메인 매치로, 그날 남은 생존자 9명이 한 판에 모두 참가했습니다. 공개된 규칙 정리에 따르면 승패는 세 라운드 합산 승점에 마니또의 승점을 곱한 최종 승점으로 갈렸고, 1~3위는 생활동으로, 4~8위는 감옥동으로 이동하며 최하위 한 명은 탈락하는 구조였습니다. 최종 승점이 1점 이상이면 피스 1개, 10점 이상이면 2개를 받는다는 보상 규칙도 함께 소개되었습니다.</p>
+    <p>이 게임이 화제가 된 이유는 '내가 얼마나 잘하느냐'만으로는 순위가 정해지지 않기 때문입니다. 나는 내가 누구의 마니또인지는 알지만 누가 내 마니또인지는 모르는 채로 시작합니다. 그래서 점수를 올리는 일, 폭탄을 떠넘기는 일, 누군가의 점수를 지켜 주는 일이 서로 얽혀 협상과 의심이 오가는 판이 만들어집니다. 방송에서의 구체적인 전개는 이 사이트에서 다루지 않습니다. 이곳은 규칙만 바탕으로 혼자서도 반복해서 즐길 수 있도록 새로 만든 게임이며, 방송 화면, 로고, 출연자 정보는 사용하지 않았고 넷플릭스나 제작사와 관계가 없습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">카드 구성과 점수 계산 예시</h2>
+    <p>카드는 보석 4종류와 폭탄으로 이루어져 있습니다. 숫자는 그대로 점수이고, 같은 종류가 구매자 칸에 몇 장 놓이느냐가 곱셈 배수가 됩니다.</p>
+    <div class="tw"><table>
+      <tr><th>종류</th><th>카드 (숫자)</th><th>장수</th><th>특징</th></tr>
+      <tr><td>💎 다이아몬드</td><td>5, 6</td><td>2장</td><td>점수가 가장 큼, 점수를 내면 피스 1개</td></tr>
+      <tr><td>🪙 금</td><td>4, 5</td><td>2장</td><td>다이아 다음으로 높고 장수가 적음</td></tr>
+      <tr><td>💿 은</td><td>2, 3, 4</td><td>3장</td><td>중간 점수, 구매자 칸에 겹칠 가능성이 있음</td></tr>
+      <tr><td>🟤 동</td><td>1, 1, 2, 2</td><td>4장</td><td>점수는 낮지만 같은 종류가 많아 곱셈이 잘 붙음</td></tr>
+      <tr><td>💣 폭탄</td><td>−6, −4</td><td>2장</td><td>들고 있으면 감점, 반드시 사람에게만 교환 가능</td></tr>
+    </table></div>
+    <p><b>예시 1</b>: 내가 은 4를 들었고 구매자 칸에 은 2, 은 3, 동 1이 놓였다면 같은 종류인 은이 2장이므로 4 × 2 = <b>+8점</b>입니다. <b>예시 2</b>: 다이아몬드 6을 들었지만 구매자 칸에 다이아몬드가 없으면 0점입니다. <b>예시 3</b>: 동 2를 들고 구매자 칸에 동이 3장 있으면 2 × 3 = +6점으로, 숫자가 작아도 흔한 종류가 구매자 칸에 몰리면 높은 점수가 나옵니다. <b>예시 4</b>: 폭탄 −6을 든 채 끝나면 −6점이고, 만약 누군가 내 차례가 아닌 때에 나에게서 폭탄을 가져갔다면 나는 즉시 +3점을 받습니다.</p>
+    <p>최종 승점은 곱셈이므로 부호가 중요합니다. 내 승점 12, 마니또의 승점 4라면 48점이지만, 마니또가 −3점이면 −36점이 됩니다. 두 점수가 모두 음수라면 곱이 양수가 되어 꼴찌권에서 순위가 뒤집힐 수도 있어요.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">이 사이트의 규칙: 방송과 다른 점</h2>
+    <p>핵심 규칙(카드 구성, 구매자 칸 셋과 휴지통 하나, 두 바퀴 교환, 3라운드, 폭탄 규칙, 피스로 한 번 엿보기, 마니또 곱셈, 동점 처리)은 규칙 정리를 그대로 따랐습니다. 다만 컴퓨터와 혼자 즐기기 위해 다음을 새로 정했습니다.</p>
+    <ul>
+      <li><b>인원</b>: 방송은 9명이지만 여기서는 나 + 컴퓨터 3~8명(총 4~9명)을 고를 수 있어요. 9명보다 적으면 낮은 보석(동 1, 1, 2, 2, 은 2, 은 3, 은 4 순서)부터 빼서 카드 수를 (인원 + 4)장에 맞추며, 폭탄 2장은 항상 포함합니다.</li>
+      <li><b>피스</b>: 시작 피스는 모두 3개이고, 1라운드 선 플레이어는 비공개 피스 경매로 정합니다. 낙찰자만 건 피스를 잃고, 최고액이 같으면 동점자끼리만 다시 겁니다. 다이아몬드로 점수를 내면 피스 1개를 얻으며, 피스 1개를 내면 게임 중 한 번 구매자 칸이나 휴지통의 카드를 확인할 수 있어요.</li>
+      <li><b>시간 제한</b>: 방송의 교환 제한 시간은 3분이었지만 여기서는 내 차례에 시간 제한이 없습니다.</li>
+      <li><b>카드 확인</b>: 내가 교환으로 가져온 카드는 직접 볼 수 있고, 나와 바꾼 사람은 자기 차례가 되어야 새 카드를 알게 됩니다. 쉬움과 보통에서는 누가 어떤 카드를 쥐었는지 알려진 정보를 초록 테두리로 자동 추적해 주고, 어려움에서는 직접 본 순간 외에 기록을 지워 기억력으로 승부합니다.</li>
+      <li><b>순위 구간</b>: 1~3위 생활동, 최하위 탈락, 나머지 감옥동으로 표시합니다. 방송의 순위 판정 순서를 따라 최종 승점이 같으면 마니또 곱 전 승점이, 그것도 같으면 3라운드 두 번째 교환에서 더 앞서 한 사람이 위입니다.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">컴퓨터 상대 소개와 난이도</h2>
+    <p>컴퓨터 상대는 판마다 8마리 동물 중 무작위로 뽑힙니다. 모두 같은 규칙으로 움직이지만 성격 때문에 선택 기준이 조금씩 달라요. 같은 상대라도 판마다 쥔 카드가 달라서 행동이 매번 달라지고, 상대의 습관을 읽는 재미가 생깁니다.</p>
+    <div class="pl" id="persList"></div>
+    <div class="tw"><table>
+      <tr><th>난이도</th><th>컴퓨터</th><th>나에게 주어지는 도움</th><th>랭킹 배수</th></tr>
+      <tr><td>🌱 쉬움</td><td>다른 사람들의 교환을 자주 놓치고 선택이 헐렁함</td><td>💡 추천 힌트, 알려진 카드 자동 추적</td><td>×1</td></tr>
+      <tr><td>🙂 보통</td><td>대부분 추적하고 가끔 실수</td><td>알려진 카드 자동 추적</td><td>×1.5</td></tr>
+      <tr><td>🔥 어려움</td><td>교환을 거의 놓치지 않고 정확한 확률 계산</td><td>없음 (직접 기억)</td><td>×2</td></tr>
+    </table></div>
+    <h3>랭킹 점수는 이렇게 계산해요</h3>
+    <p>한 판이 끝나면 <b>(최종 승점이 0보다 클 때의 승점 + 순위 보너스) × 난이도 배수</b>가 랭킹 점수입니다. 순위 보너스는 (참가 인원 − 내 순위) × 10점이고, 1위는 30점이 더해집니다. 1~3위를 연속으로 이어 가면 2연속부터 연속마다 10점씩, 최대 50점의 연속 보너스가 붙습니다. 예를 들어 6명 보통에서 최종 40점으로 1위를 하면 (40 + 50 + 30) × 1.5 = 180점이에요. 같은 날 더 높은 기록이 이미 있으면 랭킹에는 높은 쪽만 남습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">보석 암시장 공략 팁</h2>
+    <h3>1. 첫 교환은 정보 수집</h3>
+    <p>구매자 칸이나 휴지통과 바꾸면 그 카드를 내 눈으로 확인할 수 있습니다. 순서가 일찍 오는 사람은 아직 교환이 많이 남아 있어서 지금 쥔 카드가 마지막까지 가지 못하는 경우가 많아요. 첫 바퀴에서는 확실한 점수보다 구매자 칸에 무엇이 깔려 있는지 알아내는 데 집중하세요.</p>
+    <h3>2. 마지막 차례가 가장 강하다</h3>
+    <p>선 플레이어는 첫 번째이면서 마지막 순서입니다. 마지막 교환은 그 뒤에 아무도 건드리지 않으므로 결과가 확정적이에요. 구매자 칸에 이미 보이는 보석 종류가 있다면 그 종류의 카드를 가진 사람과 마지막에 바꾸는 것이 가장 좋습니다. 내 순서가 마지막에 가까울수록 폭탄에 대한 위험이 커지니 순서를 세어 보세요.</p>
+    <h3>3. 폭탄은 돌고 돈다</h3>
+    <p>폭탄을 가진 사람은 반드시 다른 플레이어와 바꿔야 하므로 폭탄은 계속 이동합니다. 내 차례 직전에 폭탄이 누구에게 있는지 알면 내가 받게 될 위험을 줄일 수 있습니다. 반대로 폭탄을 넘겨받은 상대가 곧 다시 넘기려 할 때 그 상대와 바꾸면 +3점을 얻을 기회가 사라진다는 점도 기억하세요.</p>
+    <h3>4. 마니또를 의식한 점수 관리</h3>
+    <p>내 점수는 내가 마니또인 상대의 최종 점수를 키우거나 깎습니다. 마이너스 점수를 받은 상대에게 곱해지면 상대가 큰 손해를 보지만, 그 사람이 나의 마니또는 아닙니다. 정작 중요한 것은 내 마니또가 누구든 양수로 마무리하는 것입니다. 승점이 0 이하로 떨어질 위험이 있는 판에서는 큰 점수를 노리기보다 폭탄을 피하는 안정적인 선택이 더 낫습니다.</p>
+    <h3>5. 피스는 언제 쓸까</h3>
+    <p>피스로 엿보기는 게임 전체에서 한 번뿐입니다. 구매자 칸 세 장 중 한 장을 확인하면 가능한 종류의 범위가 크게 줄어듭니다. 라운드 초반에 쓰면 정보를 오래 활용할 수 있고, 마지막 라운드에 쓰면 더 확실한 결정에 도움이 됩니다. 경매에서 피스를 많이 걸면 선을 얻지만 엿보기를 쓸 여유가 줄어드니 균형을 보세요.</p>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">자주 묻는 질문</h2>
+    <details><summary>보석 암시장은 데블스 플랜 시즌3의 어떤 게임인가요?</summary><p>넷플릭스 「데블스 플랜: 데드 어게인」(시즌3) 3일차 메인 매치에 나온 카드 교환 게임입니다. 카드 13장(보석 11장, 폭탄 2장)을 한 장씩 쥐고 두 바퀴 교환한 뒤, 구매자 칸에 놓인 보석과 같은 종류를 든 사람이 점수를 얻습니다. 이 사이트는 그 규칙을 바탕으로 만든 비공식 팬 게임이며 방송 화면이나 출연자 정보는 쓰지 않았습니다.</p></details>
+    <details><summary>카드는 몇 장이고 어떻게 구성되나요?</summary><p>총 13장입니다. 다이아몬드 5·6, 금 4·5, 은 2·3·4, 동 1·1·2·2의 보석 11장과 −6, −4 폭탄 2장이에요. 라운드마다 플레이어에게 한 장씩 나누고 남은 카드 중 3장은 구매자 칸에, 1장은 휴지통에 놓습니다.</p></details>
+    <details><summary>점수는 어떻게 계산하나요?</summary><p>교환이 끝나고 카드를 공개했을 때 내 보석과 같은 종류가 구매자 칸에 있으면 내 카드 숫자만큼 승점을 얻습니다. 같은 종류가 구매자 칸에 여러 장이면 숫자 × 장수입니다. 예를 들어 은 4를 들고 구매자 칸에 은이 2장이면 8점이에요. 다이아몬드로 점수를 내면 피스도 1개를 받고, 폭탄을 들고 있으면 적힌 만큼 감점됩니다.</p></details>
+    <details><summary>마니또 곱셈은 어떻게 작동하나요?</summary><p>모두에게 마니또가 있고, 최종 승점은 내 승점 × 내 마니또의 승점입니다. 나는 내가 누구의 마니또인지(내 점수가 누구에게 곱해지는지)는 알지만 누가 내 마니또인지는 모릅니다. 마니또의 승점이 음수면 내 점수가 크게 깎이고, 둘 다 음수면 곱이 양수가 됩니다.</p></details>
+    <details><summary>폭탄 카드는 어떻게 다루나요?</summary><p>폭탄을 든 사람은 반드시 다른 플레이어와 교환해야 하고 구매자 칸이나 휴지통과는 바꿀 수 없습니다. 내 폭탄을 다른 사람이 자기 차례에 가져가면 나는 즉시 +3점을 받아요. 다음 라운드 선 플레이어는 −6 폭탄을 든 사람이고, 없으면 −4 폭탄을 든 사람, 둘 다 아무도 없으면 선이 그대로입니다.</p></details>
+    <details><summary>피스는 어디에 쓰나요?</summary><p>시작할 때 모두 피스 3개를 갖고, 1라운드 선 플레이어를 정하는 비공개 경매에 걸 수 있습니다. 낙찰자만 건 피스를 잃어요. 또 게임 중 한 번, 피스 1개를 내고 구매자 칸이나 휴지통의 카드 한 장을 몰래 확인할 수 있습니다. 다이아몬드로 점수를 내면 피스를 1개 얻습니다.</p></details>
+    <details><summary>9명보다 적게 하면 카드는 어떻게 되나요?</summary><p>플레이어 수에 4를 더한 장수만 사용합니다. 폭탄 2장은 항상 넣고 낮은 보석(동 1, 1, 2, 2, 은 2, 은 3, 은 4 순서)부터 뺍니다. 예를 들어 4명이면 다이아몬드 5·6, 금 4·5, 은 3·4, 폭탄 −6·−4의 8장으로 하고, 6명이면 동 2장과 은 2, 3, 4가 들어갑니다.</p></details>
+    <details><summary>컴퓨터 상대는 어떻게 움직이나요?</summary><p>판마다 여덟 가지 성격 중 무작위로 뽑힙니다. 컴퓨터는 자기가 직접 본 카드와 모두에게 보이는 교환 기록만 알고, 아직 모르는 카드는 남은 카드 중에서 가능한 경우를 여러 번 뽑아 기대 점수를 계산해 교환 대상을 고릅니다. 성격에 따라 폭탄을 넘기는 대상, 위험을 감수하는 정도, 정보를 모으는 습관이 달라지고 난이도가 높을수록 추적이 정확합니다.</p></details>
+    <details><summary>랭킹 점수는 어떻게 계산하나요?</summary><p>(최종 승점이 0보다 클 때의 승점 + 순위 보너스) × 난이도 배수입니다. 순위 보너스는 (인원 − 내 순위) × 10점에 1위는 30점을 더하고, 배수는 쉬움 1, 보통 1.5, 어려움 2입니다. 1~3위를 연속으로 하면 2연속부터 10점씩, 최대 50점의 보너스가 붙으며 결과는 오늘·이번 주·전체 랭킹에 닉네임으로 기록됩니다.</p></details>
+    <details><summary>기록과 개인정보는 어떻게 저장되나요?</summary><p>플레이 횟수, 최고 점수, 연속 기록은 내 브라우저에만 저장됩니다. 랭킹에는 직접 입력한 닉네임과 점수만 공개로 저장되며 이름이나 연락처 같은 개인정보는 받지 않습니다.</p></details>
+  </section>
+
+  <section class="card">
+    <h2 style="margin-top:0">보석 암시장이 주는 즐거움</h2>
+    <p>보석 암시장은 운에 맡기는 카드 교환처럼 보이지만 기억, 확률, 눈치가 한 판에 모두 들어 있습니다. 어떤 카드가 어디로 갔는지 따라가는 추적, 구매자 칸에 어떤 종류가 놓였을지 짐작하는 확률 감각, 누가 폭탄을 들고 있을지 가늠하는 눈치가 필요합니다. 한 판이 5~10분이라 짧게 즐기기 좋고, 컴퓨터 성격이 매번 바뀌어 같은 판이 반복되지 않아요.</p>
+    <h3>업데이트와 운영 안내</h3>
+    <p>카드와 마니또 배치, 컴퓨터 상대는 판마다 새로 무작위로 정해집니다. 기록은 내 브라우저에만 저장되고, 랭킹에는 직접 입력한 닉네임과 점수만 공개로 저장됩니다. 앞으로 모드와 상대를 계속 추가할 예정이고, 사이트는 광고 수익으로 운영되므로 광고가 보이더라도 양해 부탁드립니다.</p>
+    <h3>비공식 팬 사이트 안내</h3>
+    <p>이 사이트는 넷플릭스·데블스 플랜 제작사와 관계없는 비공식 팬 사이트입니다. 방송에 소개된 게임 규칙을 바탕으로 직접 구현했으며 넷플릭스 로고, 방송 화면, 출연자의 이름과 얼굴은 사용하지 않았습니다. 상표와 저작물의 권리는 각 권리자에게 있습니다.</p>
+  </section>
+
+  <div class="ad"><ins class="adsbygoogle" style="display:block;min-height:100px" data-ad-client="ca-pub-8240152082486968" data-ad-format="auto" data-full-width-responsive="true"></ins></div>
+  <div id="more"></div>
+</main>
+<footer>
+  <p><a href="privacy.html">개인정보처리방침</a> · 문의: <a href="https://hoony8355.github.io/">hoony8355.github.io</a></p>
+  <p>© 보석 암시장. 넷플릭스·데블스 플랜과 무관한 비공식 팬 사이트이며, 상표는 각 권리자에게 있습니다. 카드 그래픽은 직접 제작했습니다.</p>
+</footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="알림"><div class="box" id="mbox"></div></div>
+<script>
+(function(){
+'use strict';
+var SITE='gem-market',TEST=location.search.indexOf('_test=1')>-1,PAGE='https://hoony8355.github.io/gem-market/';
+function $(id){return document.getElementById(id)}
+function rnd(n){return Math.floor(Math.random()*n)}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=rnd(i+1),t=a[i];a[i]=a[j];a[j]=t}return a}
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+if(window.HubKit)HubKit.init({site:TEST?'_test':SITE,order:'desc',unit:'점',name:'보석 암시장'});
+
+/* ===== 카드 데이터 ===== */
+var CARDS=[{t:'D',n:5},{t:'D',n:6},{t:'G',n:4},{t:'G',n:5},{t:'S',n:2},{t:'S',n:3},{t:'S',n:4},{t:'C',n:1},{t:'C',n:1},{t:'C',n:2},{t:'C',n:2},{t:'B',n:-6},{t:'B',n:-4}];
+var TN={D:'다이아몬드',G:'금',S:'은',C:'동',B:'폭탄'},TE={D:'💎',G:'🪙',S:'💿',C:'🟤',B:'💣'};
+var DROP=[7,8,9,10,4,5,6,2,3];
+function idOf(t,n){for(var i=0;i<CARDS.length;i++)if(CARDS[i].t===t&&CARDS[i].n===n)return i;return 0}
+function cardHTML(id,mini){
+ if(id<0)return '<div class="cd back'+(mini?' mini':'')+'"><b>?</b></div>';
+ var c=CARDS[id];
+ return '<div class="cd f t'+c.t+(mini?' mini':'')+'"><span class="ct">'+TN[c.t]+'</span><span class="ce">'+TE[c.t]+'</span><span class="cn">'+c.n+'</span></div>';
+}
+function cname(id){var c=CARDS[id];return TE[c.t]+' '+TN[c.t]+' '+c.n}
+
+/* ===== 컴퓨터 성격 ===== */
+var NEUTRAL={id:'n',noise:1,info:.3,rk:0,greed:1,bw:1,dump:0,coop:0,peek:.5,bid:1};
+var PERS=[
+{id:'calc',emoji:'🦊',name:'여우',tag:'계산형',desc:'확률을 계산해 기대 점수가 가장 높은 교환을 고릅니다. 가장 정석적인 상대.',noise:.8,info:.4,peek:.5,bid:1},
+{id:'tiger',emoji:'🐯',name:'호랑이',tag:'공격형',desc:'큰 점수를 노리며 피스 경매도 세게 겁니다. 폭탄은 1등에게 넘기려 합니다.',greed:1.3,dump:1.4,info:.2,peek:.2,bid:2,rk:.1},
+{id:'turtle',emoji:'🐢',name:'거북이',tag:'소심형',desc:'폭탄을 극도로 피하고 확실한 카드만 잡습니다. 모험은 하지 않습니다.',rk:-.5,bw:1.4,noise:.8,info:.1,peek:.3,bid:0},
+{id:'owl',emoji:'🦉',name:'부엉이',tag:'관찰형',desc:'모르는 칸을 열어 보는 것을 좋아하고 피스로 카드를 일찍 엿봅니다.',info:1.4,peek:.95,bid:0},
+{id:'rabbit',emoji:'🐰',name:'토끼',tag:'도박형',desc:'한 방을 노리는 변동성 선택을 즐깁니다. 행동을 예측하기 어렵습니다.',rk:.55,noise:1.8,info:.5,peek:.3,bid:-1},
+{id:'dog',emoji:'🐶',name:'강아지',tag:'협력형',desc:'자기가 마니또인 상대에게 폭탄을 안 넘기고 좋은 카드를 건네려 합니다.',coop:1,info:.3,peek:.4,bid:1},
+{id:'raccoon',emoji:'🦝',name:'너구리',tag:'방해형',desc:'점수 1등을 끌어내리는 데 집중합니다. 폭탄이 생기면 선두에게 넘깁니다.',dump:2.6,greed:1.1,info:.2,peek:.3,bid:2},
+{id:'elephant',emoji:'🐘',name:'코끼리',tag:'기억형',desc:'누가 어떤 카드를 가졌는지 거의 잊지 않습니다. 쉬움 난이도에서도 추적이 정확합니다.',noise:.5,info:.5,peek:.4,bid:1,mem:1}
+];
+var DIFF={easy:{n:'쉬움',T:2.0,track:.4,S:30,peek:.4,mult:1},normal:{n:'보통',T:1.0,track:.8,S:50,peek:.8,mult:1.5},hard:{n:'어려움',T:.35,track:1,S:90,peek:1,mult:2}};
+
+/* ===== 게임 상태/엔진 ===== */
+var g=null,run=0,ui={mode:'',sel:-1,resolve:null,fast:false,redraw:null,hint:''};
+var LSK='gm_stats';
+function loadStats(){try{return JSON.parse(localStorage.getItem(LSK))||{}}catch(e){return{}}}
+function saveStats(s){try{localStorage.setItem(LSK,JSON.stringify(s))}catch(e){}}
+
+function newGame(N,diff){
+ var ps=shuffle(PERS.slice()).slice(0,N-1),me=rnd(N),seats=[],i;
+ for(i=0;i<N;i++){
+  if(i===me)seats.push({name:'나',emoji:'🙋',tag:'',p:null,isUser:true,score:0,pieces:3,peeked:false,rp:[]});
+  else{var p=ps.shift();seats.push({name:p.name,emoji:p.emoji,tag:p.tag,p:p,isUser:false,score:0,pieces:3,peeked:false,rp:[]})}
+ }
+ var perm=shuffle(range(N)),target=[],my=[];
+ for(i=0;i<N;i++)target[perm[i]]=perm[(i+1)%N];
+ for(i=0;i<N;i++)my[target[i]]=i;
+ var deck=[];for(i=0;i<13;i++)if(DROP.slice(0,9-N).indexOf(i)<0)deck.push(i);
+ return{N:N,diff:diff,me:me,seats:seats,manitoOf:target,myManito:my,deck:deck,round:0,dealer:0,hold:[],know:[],gift:[],turns:[],t:0,cur:-1,reveal:false,notes:diff!=='hard',log:[],flash:[]};
+}
+function range(n){var a=[];for(var i=0;i<n;i++)a.push(i);return a}
+function dealRound(g){
+ var N=g.N,P=N+4,i;
+ g.hold=shuffle(g.deck.slice());
+ g.know=[];for(var o=0;o<N;o++){var k=[];for(i=0;i<P;i++)k.push(-1);k[o]=g.hold[o];g.know.push(k)}
+ g.gift=[];for(i=0;i<N;i++)g.gift.push(0);
+ var order=[];for(i=0;i<N;i++)order.push((g.dealer+i)%N);
+ g.order=order;g.turns=order.concat(order.slice().reverse());g.t=0;g.cur=-1;g.reveal=false;g.flash=[];
+ g.seats.forEach(function(s){s.rpRound=0});
+}
+function trackChance(g,o){
+ var s=g.seats[o];
+ if(s.isUser)return g.notes?1:0;
+ var d=DIFF[g.diff].track;
+ if(s.p&&s.p.mem)d=Math.max(d,.95);
+ return d;
+}
+function doSwap(g,a,q){
+ var N=g.N,x=g.hold[a],y=g.hold[q];
+ if(q<N&&CARDS[y].t==='B')g.gift[q]++;
+ g.hold[a]=y;g.hold[q]=x;
+ for(var o=0;o<N;o++){
+  var k=g.know[o],t;
+  if(o===a){k[a]=y;k[q]=x;continue}
+  var keep=(o===q)?true:(Math.random()<trackChance(g,o));
+  if(keep){t=k[a];k[a]=k[q];k[q]=t}else{k[a]=-1;k[q]=-1}
+ }
+}
+function doPeek(g,a,q){g.know[a][q]=g.hold[q];g.seats[a].pieces--;g.seats[a].peeked=true}
+function nameOf(g,pos){return pos<g.N?(g.seats[pos].emoji+' '+g.seats[pos].name):(pos<g.N+3?'구매자 '+(pos-g.N+1)+'번 칸':'휴지통')}
+
+function evalOptions(g,a,p,S){
+ var N=g.N,P=N+4,k=g.know[a],me=g.hold[a],seen={},unseen=[],unk=[],i,j,b;
+ for(i=0;i<P;i++){if(k[i]>=0)seen[k[i]]=1;else unk.push(i)}
+ for(i=0;i<g.deck.length;i++)if(!seen[g.deck[i]])unseen.push(g.deck[i]);
+ var samples=[];
+ for(j=0;j<S;j++){var arr=k.slice(),sh=shuffle(unseen.slice());for(i=0;i<unk.length;i++)arr[unk[i]]=sh[i];samples.push(arr)}
+ var after=g.turns.length-g.t-1,myLater=0;
+ for(i=g.t+1;i<g.turns.length;i++)if(g.turns[i]===a)myLater++;
+ var stay=Math.max(.35,1-.55*(after-myLater)/(2*N)),bw=(myLater>0?.35:.85)*(p.bw||1),greed=p.greed||1,rk=p.rk||0;
+ var leader=-1,best=-1e9,eq=true;
+ for(i=0;i<N;i++){if(i===a)continue;if(g.seats[i].score>best){if(best>-1e9)eq=false;best=g.seats[i].score;leader=i}else if(g.seats[i].score<best)eq=false}
+ if(eq)leader=-1;
+ var meC=CARDS[me],tgt=g.manitoOf[a],opts=[];
+ for(var q=0;q<P;q++){
+  if(q===a)continue;if(meC.t==='B'&&q>=N)continue;
+  var sum=0,sq=0;
+  for(j=0;j<S;j++){
+   var ar=samples[j],c=CARDS[ar[q]],v;
+   if(c.t==='B'){v=c.n*bw;if(q<N)v-=.9}
+   else{var cnt=0;for(b=0;b<3;b++){var bid=(N+b===q)?me:ar[N+b];if(CARDS[bid].t===c.t)cnt++}v=stay*c.n*cnt*greed+((c.t==='D'&&cnt)?stay*1.2:0)}
+   sum+=v;sq+=v*v;
+  }
+  var mean=sum/S,sd=Math.sqrt(Math.max(0,sq/S-mean*mean)),sc=mean+rk*sd;
+  if(k[q]<0)sc+=(q>=N?1:.4)*(p.info||0)*(g.t<N?1:.4);
+  if(meC.t==='B'&&q<N){if(q===leader)sc+=(p.dump||0);if(q===tgt)sc-=2.5*(p.coop||0)}
+  if(meC.t!=='B'&&q===tgt&&p.coop)sc+=.35*p.coop*meC.n;
+  opts.push({pos:q,score:sc,mean:mean});
+ }
+ return opts;
+}
+function pickOpt(opts,T){
+ var mx=-1e9,i;for(i=0;i<opts.length;i++)if(opts[i].score>mx)mx=opts[i].score;
+ var w=opts.map(function(o){return Math.exp((o.score-mx)/Math.max(.05,T))}),tot=0;w.forEach(function(x){tot+=x});
+ var r=Math.random()*tot;for(i=0;i<opts.length;i++){r-=w[i];if(r<=0)return opts[i]}
+ return opts[opts.length-1];
+}
+function aiMove(g,a){var s=g.seats[a],d=DIFF[g.diff],p=s.p||NEUTRAL;return pickOpt(evalOptions(g,a,p,d.S),d.T*(p.noise||1))}
+function aiWantsPeek(g,a){
+ var s=g.seats[a],p=s.p||NEUTRAL;
+ if(s.peeked||s.pieces<1||g.t>=g.N)return -1;
+ var pr=Math.min(.95,(p.peek||.3)*DIFF[g.diff].peek*(1+.3*(g.round-1)));
+ if(Math.random()>pr)return -1;
+ var k=g.know[a],c=[],i;
+ for(i=g.N;i<g.N+3;i++)if(k[i]<0)c.push(i);
+ if(!c.length&&k[g.N+3]<0)c.push(g.N+3);
+ return c.length?c[rnd(c.length)]:-1;
+}
+function scoreRound(g){
+ var N=g.N,buyer=[g.hold[N],g.hold[N+1],g.hold[N+2]],res=[];
+ for(var i=0;i<N;i++){
+  var c=CARDS[g.hold[i]],pts=0,mult=0,s=g.seats[i];
+  if(c.t==='B')pts=c.n;
+  else{for(var b=0;b<3;b++)if(CARDS[buyer[b]].t===c.t)mult++;if(mult>0){pts=c.n*mult;if(c.t==='D')s.pieces++}}
+  var bonus=g.gift[i]*3,tot=pts+bonus;
+  s.score+=tot;s.rp[g.round-1]=tot;
+  res.push({i:i,card:g.hold[i],pts:pts,mult:mult,bonus:bonus,tot:tot});
+ }
+ return res;
+}
+function nextDealer(g){
+ for(var i=0;i<g.N;i++)if(g.hold[i]===11)return i;
+ for(i=0;i<g.N;i++)if(g.hold[i]===12)return i;
+ return g.dealer;
+}
+function finalRank(g){
+ var N=g.N,arr=[],last=g.turns.slice(N);
+ for(var i=0;i<N;i++){
+  var base=g.seats[i].score,m=g.myManito[i],ms=g.seats[m].score;
+  arr.push({i:i,base:base,m:m,ms:ms,fin:base*ms,sec:last.indexOf(i)});
+ }
+ arr.sort(function(a,b){return b.fin-a.fin||b.base-a.base||a.sec-b.sec});
+ arr.forEach(function(r,idx){r.rank=idx+1;r.pc=r.fin>=10?2:(r.fin>=1?1:0)});
+ return arr;
+}
+
+/* ===== UI ===== */
+function setMsg(h){$('msg').innerHTML=h}
+function setActs(list){
+ var el=$('acts');el.innerHTML='';
+ list.forEach(function(b){
+  var e=document.createElement('button');e.textContent=b.label;if(b.cls)e.className=b.cls;if(b.dis)e.disabled=true;
+  e.onclick=function(){if(b.fn)b.fn();else if(ui.resolve)ui.resolve(b.v)};
+  el.appendChild(e);
+ });
+}
+function logAdd(t){g.log.unshift(t);if(g.log.length>40)g.log.pop();var el=$('log');if(el){el.innerHTML=g.log.slice(0,14).map(function(x){return'<div>'+x+'</div>'}).join('')}}
+function render(){
+ if(!g)return;
+ var N=g.N,me=g.me,rv=g.reveal,i,h='',kn=g.know[me]||null,bombMe=g.hold.length&&CARDS[g.hold[me]].t==='B';
+ var pk=ui.mode==='pick'||ui.mode==='peekpick';
+ $('felt').className=pk?'pk':'';
+ for(i=0;i<N;i++){
+  var s=g.seats[i],kid=g.hold.length?(rv?g.hold[i]:(kn?kn[i]:-1)):-1;
+  var cls='seat'+(i===me?' me':'')+((i===g.cur&&!rv)?' act':'')+(ui.sel===i?' sel':'')+(g.manitoOf[me]===i?' tgt':'')+((kid>=0&&!rv)?' kn':'')+(g.flash.indexOf(i)>-1?' flash':'');
+  if(ui.mode==='peekpick')cls+=' dis';
+  h+='<div class="'+cls+'" data-pos="'+i+'" role="button" tabindex="0" aria-label="'+esc(s.name)+'"><div class="cw">'+cardHTML(kid,true)+'</div><div class="si"><div class="nm">'+s.emoji+' '+esc(s.name)+(g.round&&i===g.dealer?' <b class="dlr">선</b>':'')+'<i>'+(s.tag||'플레이어')+'</i></div><div class="sc">'+s.score+'점 · 🧩'+s.pieces+'</div></div></div>';
+ }
+ $('seats').innerHTML=h;
+ h='';
+ for(i=N;i<N+4;i++){
+  var kid2=g.hold.length?(rv?g.hold[i]:(kn?kn[i]:-1)):-1;
+  var c2='slot'+(i===N+3?' trash':'')+(ui.sel===i?' sel':'')+((kid2>=0&&!rv)?' kn':'')+(g.flash.indexOf(i)>-1?' flash':'');
+  if(ui.mode==='pick'&&bombMe)c2+=' dis';
+  h+='<div class="'+c2+'" data-pos="'+i+'" role="button" tabindex="0" aria-label="'+(i===N+3?'휴지통':'구매자 '+(i-N+1)+'번 칸')+'"><div class="cw">'+cardHTML(kid2,false)+'</div><small>'+(i===N+3?'🗑 휴지통':'🛒 구매자 '+(i-N+1))+'</small></div>';
+ }
+ $('center').innerHTML=h;
+ var mk=g.hold.length?g.know[me][me]:-1,sm=g.seats[me];
+ $('mine').innerHTML='<div class="cw '+(mk>=0?'kn':'')+'">'+cardHTML(mk,false)+'</div><div class="mt"><b>내 카드</b>: '+(mk>=0?cname(mk):'지금 뭘 들고 있는지 몰라요')+'<br>🎯 내 점수가 곱해지는 상대: <b>'+g.seats[g.manitoOf[me]].emoji+' '+esc(g.seats[g.manitoOf[me]].name)+'</b><br>🧩 피스 '+sm.pieces+(sm.peeked?' (엿보기 사용함)':'')+'</div>';
+ var tot=g.turns.length;
+ $('hud').textContent=(g.round?'라운드 '+g.round+'/3':'준비')+(g.turns.length&&!rv?' · 교환 '+Math.min(g.t+1,tot)+'/'+tot:'')+(g.round?' · 선 '+g.seats[g.dealer].emoji+g.seats[g.dealer].name:'');
+}
+function ask(){return new Promise(function(res){ui.resolve=function(v){ui.resolve=null;res(v)}})}
+function chk(my){if(my!==run)throw 'abort'}
+async function W(ms,my){await sleep(ui.fast?Math.round(ms/3):ms);chk(my)}
+
+/* 모달 */
+var modalRes=null,modalKeep=null;
+function showModal(html){$('mbox').innerHTML=html;$('modal').classList.add('show');$('mbox').scrollTop=0}
+function hideModal(){$('modal').classList.remove('show')}
+function askModal(html,keep){modalKeep=keep||null;showModal(html);return new Promise(function(res){modalRes=res})}
+$('modal').addEventListener('click',function(e){
+ var b=e.target.closest('[data-v]');if(!b)return;
+ var v=b.getAttribute('data-v');
+ if(b.hasAttribute('data-keep')){if(modalKeep)modalKeep(v,b);return}
+ hideModal();var r=modalRes;modalRes=null;if(r)r(v);
+});
+
+/* 판 클릭 */
+function onTile(e){
+ var t=e.target.closest('[data-pos]');if(!t||!g)return;
+ var pos=+t.getAttribute('data-pos'),N=g.N;
+ if(ui.mode==='pick'){
+  if(pos===g.me){setMsg('내 카드는 내가 들고 있는 카드예요. 바꿀 상대를 골라 주세요.');return}
+  if(pos>=N&&CARDS[g.hold[g.me]].t==='B'){setMsg('💣 폭탄을 들고 있으면 다른 플레이어와만 교환할 수 있어요!');return}
+  ui.sel=(ui.sel===pos)?-1:pos;
+  if(ui.redraw)ui.redraw();render();
+ }else if(ui.mode==='peekpick'){
+  if(pos>=N&&ui.resolve)ui.resolve({t:'peekpos',pos:pos});
+  else setMsg('피스는 구매자 칸이나 휴지통의 카드를 확인하는 데만 쓸 수 있어요.');
+ }
+}
+$('felt').addEventListener('click',onTile);
+$('felt').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();onTile(e)}});
+
+/* ===== 진행 ===== */
+async function userTurn(my){
+ var a=g.me,s=g.seats[a],N=g.N;
+ ui.sel=-1;ui.hint='';
+ var draw=function(){
+  var bomb=CARDS[g.hold[a]].t==='B';
+  setMsg('🙋 <b>내 차례!</b> '+(bomb?'💣 폭탄이라 다른 플레이어와만 바꿀 수 있어요.':'바꿀 대상을 터치하세요 (플레이어 · 구매자 칸 · 휴지통).')+(ui.hint?'<br><small>'+ui.hint+'</small>':''));
+  var btns=[{label:ui.sel<0?'교환 대상을 고르세요':'🔁 교환: '+nameOf(g,ui.sel),cls:'primary',dis:ui.sel<0,v:'swap'}];
+  if(!s.peeked&&s.pieces>0)btns.push({label:'🧩 피스로 엿보기',v:'peek'});
+  if(g.diff==='easy')btns.push({label:'💡 힌트',v:'hint'});
+  setActs(btns);
+ };
+ ui.redraw=draw;
+ while(true){
+  ui.mode='pick';draw();render();
+  var r=await ask();chk(my);
+  if(r==='swap'&&ui.sel>=0)break;
+  if(r==='hint'){
+   var o=evalOptions(g,a,NEUTRAL,70).sort(function(x,y){return y.score-x.score}).slice(0,3);
+   ui.hint='💡 추천: '+o.map(function(x,i){return(i+1)+') '+nameOf(g,x.pos)+' (기대 '+(x.mean>=0?'+':'')+x.mean.toFixed(1)+')'}).join(' · ');
+  }
+  if(r==='peek'){
+   ui.mode='peekpick';setMsg('🧩 엿볼 칸(구매자 1~3번 또는 휴지통)을 터치하세요. 게임 중 한 번만, 피스 1개가 들어요.');
+   setActs([{label:'취소',v:'cancel'}]);render();
+   var r2=await ask();chk(my);
+   if(r2&&r2.t==='peekpos'){doPeek(g,a,r2.pos);logAdd('🙋 나: 피스 1개를 내고 '+nameOf(g,r2.pos)+'을(를) 확인 → <b>'+cname(g.hold[r2.pos])+'</b>');ui.sel=-1}
+  }
+ }
+ var q=ui.sel,before=g.hold[a];
+ ui.mode='';ui.redraw=null;setActs([]);
+ var wasBombMine=false;
+ doSwap(g,a,q);
+ g.flash=[a,q];ui.sel=-1;render();
+ var got=g.hold[a];
+ logAdd('🙋 나 ↔ '+nameOf(g,q)+' (받은 카드: <b>'+cname(got)+'</b>)');
+ setMsg('🔁 '+nameOf(g,q)+'와 교환! 받은 카드: <b>'+cname(got)+'</b>');
+ await W(1200,my);
+ g.flash=[];
+}
+async function aiTurn(a,my){
+ var s=g.seats[a],N=g.N;
+ ui.mode='';setActs([]);
+ var nxt=0;for(var z=g.t+1;z<g.turns.length;z++){nxt++;if(g.turns[z]===g.me)break}
+ setMsg(s.emoji+' '+esc(s.name)+'('+s.tag+')이(가) 생각 중...<br><small>내 차례까지 '+nxt+'번</small>');render();
+ await W(520,my);
+ var pq=aiWantsPeek(g,a);
+ if(pq>=0){doPeek(g,a,pq);logAdd(s.emoji+' '+esc(s.name)+': 피스 1개를 내고 카드를 확인했어요 (남은 피스 '+s.pieces+')');render();await W(450,my)}
+ var o=aiMove(g,a),q=o.pos;
+ var meKnownBomb=(q===g.me&&g.know[g.me][g.me]>=0&&CARDS[g.know[g.me][g.me]].t==='B');
+ doSwap(g,a,q);
+ g.flash=[a,q];render();
+ logAdd(s.emoji+' '+esc(s.name)+' ↔ '+nameOf(g,q)+(meKnownBomb?' <b>(내 폭탄을 가져갔어요! +3점 예정)</b>':''));
+ setMsg(s.emoji+' '+esc(s.name)+' ↔ '+nameOf(g,q)+(meKnownBomb?'<br>💣 내 폭탄을 가져갔어요! 라운드 끝에 +3점':''));
+ await W(700,my);
+ g.flash=[];
+}
+function bidHTML(g,re){
+ var s=g.seats[g.me],b='';
+ for(var i=0;i<=s.pieces;i++)b+='<button class="'+(i?'':'')+'" data-v="'+i+'" style="min-width:48px;margin:3px">'+i+'</button>';
+ return '<div class="big">🧩</div><h2 style="margin:.2rem 0">'+(re?'동점! 재경매':'1라운드 선 플레이어 경매')+'</h2><p style="font-size:.9rem">피스를 비공개로 겁니다. <b>가장 많이 건 사람이 선 플레이어</b>가 되고 걸린 피스는 낙찰자만 잃어요. 선은 교환을 맨 처음과 맨 마지막에 해요. 내 피스 <b>'+s.pieces+'개</b></p><div>'+b+'</div>';
+}
+function aiBid(g,i,round,pmax){
+ var s=g.seats[i],p=s.p,b=(p.id==='rabbit')?rnd(4):Math.round(p.bid+(Math.random()-.5)*1.4);
+ if(round>0)b=Math.max(b,pmax)+(Math.random()<.5?1:0);
+ return Math.max(0,Math.min(s.pieces,b));
+}
+async function auction(my){
+ var cand=range(g.N),round=0,pmax=0;
+ while(true){
+  var bids={};
+  cand.forEach(function(i){if(i!==g.me)bids[i]=aiBid(g,i,round,pmax)});
+  if(cand.indexOf(g.me)>-1){var v=await askModal(bidHTML(g,round>0));chk(my);bids[g.me]=Math.min(+v,g.seats[g.me].pieces)}
+  var mx=-1;cand.forEach(function(i){if(bids[i]>mx)mx=bids[i]});
+  var tied=cand.filter(function(i){return bids[i]===mx}),forced=(tied.length>1&&round>=2);
+  var win=tied.length===1?tied[0]:(forced?tied[rnd(tied.length)]:-1);
+  var rows=cand.map(function(i){return'<tr'+(i===g.me?' class="mer"':'')+'><td class="l">'+g.seats[i].emoji+' '+esc(g.seats[i].name)+'</td><td>'+bids[i]+'</td></tr>'}).join('');
+  var msg=win>=0?'🎉 <b>'+g.seats[win].emoji+' '+esc(g.seats[win].name)+'</b>'+(forced?'(동점 추첨)':'')+' 낙찰! 1라운드 선 플레이어예요. 피스 '+mx+'개를 냅니다.':'동점이에요! 최고액이 같은 사람끼리만 다시 경매합니다.';
+  await askModal('<div class="big">🧩</div><h2 style="margin:.2rem 0">경매 결과</h2><table><tr><th>플레이어</th><th>건 피스</th></tr>'+rows+'</table><p>'+msg+'</p><button class="primary" data-v="ok">확인</button>');chk(my);
+  if(win>=0){g.seats[win].pieces-=mx;logAdd('🧩 경매: '+g.seats[win].emoji+' '+esc(g.seats[win].name)+' 낙찰(피스 '+mx+'개) → 1라운드 선');return win}
+  cand=tied;round++;pmax=mx;
+ }
+}
+function roundSummaryHTML(g,res,last){
+ var N=g.N,buyer='';
+ for(var b=0;b<3;b++)buyer+='<div class="cw">'+cardHTML(g.hold[N+b],false)+'<br>구매자 '+(b+1)+'</div>';
+ buyer+='<div class="cw">'+cardHTML(g.hold[N+3],false)+'<br>🗑 휴지통</div>';
+ var rows=res.map(function(r){
+  var s=g.seats[r.i],note='';
+  if(CARDS[r.card].t==='B')note='💣 감점';else if(r.mult>0)note=(CARDS[r.card].n+'×'+r.mult)+(CARDS[r.card].t==='D'?' +🧩':'');else note='일치 없음';
+  if(r.bonus)note+=' · 폭탄 선물 +'+r.bonus;
+  return'<tr'+(r.i===g.me?' class="mer"':'')+'><td class="l">'+s.emoji+' '+esc(s.name)+'</td><td>'+cname(r.card)+'</td><td class="l">'+note+'</td><td><b>'+(r.tot>0?'+':'')+r.tot+'</b></td><td>'+s.score+'</td></tr>';
+ }).join('');
+ return'<h2 style="margin:.2rem 0">라운드 '+g.round+' 결과</h2><div class="row3">'+buyer+'</div><div class="tw"><table><tr><th>플레이어</th><th>카드</th><th>계산</th><th>이번</th><th>누적</th></tr>'+rows+'</table></div><p style="font-size:.85rem">구매자 칸의 보석과 같은 종류를 들면 숫자 × 장수만큼 승점이에요.</p><button class="primary" data-v="ok">'+(last?'🔓 마니또 공개 · 최종 결과':'다음 라운드 ▶')+'</button>';
+}
+async function playGame(N,diff){
+ var my=++run;
+ g=newGame(N,diff);ui.mode='';ui.sel=-1;ui.resolve=null;
+ $('intro').style.display='none';$('board').style.display='';
+ setActs([]);g.log=[];$('log').innerHTML='';
+ render();
+ if(window.HubKit)HubKit.hit('p');
+ try{
+  var tg=g.seats[g.manitoOf[g.me]];
+  await askModal('<div class="big">🎯</div><h2 style="margin:.2rem 0">나의 마니또 카드</h2><p>당신은 <b style="font-size:1.1rem">'+tg.emoji+' '+esc(tg.name)+'</b>의 마니또예요.<br>그러니 <b>내 승점은 '+esc(tg.name)+'의 최종 승점에 곱해집니다.</b></p><p style="font-size:.88rem;color:var(--muted)">반대로 <b>누가 나의 마니또인지(내 최종 승점에 곱해질 사람)는 모릅니다.</b> 마지막에 내 승점 × 내 마니또의 승점으로 순위가 정해져요. 판 위 🎯 표시가 내가 마니또인 상대예요.</p><button class="primary" data-v="ok">확인</button>');chk(my);
+  g.dealer=await auction(my);
+  for(var r=1;r<=3;r++){
+   g.round=r;dealRound(g);
+   logAdd('— 라운드 '+r+' 시작 · 선 '+g.seats[g.dealer].emoji+esc(g.seats[g.dealer].name)+' —');
+   setMsg('🃏 카드를 나눴어요. 내 카드를 확인하세요! 내 카드는 초록 테두리로 보여요.');render();setActs([{label:'교환 시작 ▶',cls:'primary',v:'go'}]);
+   await ask();chk(my);
+   for(g.t=0;g.t<g.turns.length;g.t++){
+    var a=g.turns[g.t];g.cur=a;g.know[a][a]=g.hold[a];
+    if(a===g.me)await userTurn(my);else await aiTurn(a,my);
+   }
+   g.cur=-1;g.reveal=true;g.t=g.turns.length-1;ui.mode='';
+   var res=scoreRound(g);render();setActs([]);setMsg('🔓 카드를 모두 공개했어요!');
+   logAdd('— 라운드 '+r+' 종료 —');
+   await askModal(roundSummaryHTML(g,res,r===3));chk(my);
+   if(r<3){g.dealer=nextDealer(g)}
+   g.reveal=false;
+  }
+  await finish(my);
+ }catch(e){if(e!=='abort')throw e}
+}
+async function finish(my){
+ var N=g.N,rk=finalRank(g),meR=null,i;
+ rk.forEach(function(x){if(x.i===g.me)meR=x});
+ g.reveal=true;render();
+ var st=loadStats();
+ st.games=(st.games||0)+1;
+ var top3=meR.rank<=3;
+ st.streak=top3?(st.streak||0)+1:0;st.bestStreak=Math.max(st.bestStreak||0,st.streak);
+ if(meR.rank===1)st.wins=(st.wins||0)+1;
+ var base=Math.max(0,meR.fin),bonus=(N-meR.rank)*10+(meR.rank===1?30:0),mult=DIFF[g.diff].mult;
+ var sb=st.streak>=2?Math.min(5,st.streak-1)*10:0;
+ var score=Math.round((base+bonus)*mult)+sb;
+ st.best=Math.max(st.best||0,score);st.bestFin=Math.max(st.bestFin==null?-1e9:st.bestFin,meR.fin);
+ saveStats(st);showStats();
+ if(window.HubKit)HubKit.hit('c');
+ var zone=meR.rank<=3?'생활동':(meR.rank===N?'탈락':'감옥동');
+ var res={rk:rk,me:meR,score:score,zone:zone,N:N,diff:g.diff,sb:sb,streak:st.streak,submitted:false};
+ g.result=res;
+ var medal=meR.rank===1?'🥇':(meR.rank===2?'🥈':(meR.rank===3?'🥉':(zone==='탈락'?'💀':'🏁')));
+ var rows=rk.map(function(x){var s=g.seats[x.i],m=g.seats[x.m];
+  return'<tr'+(x.i===g.me?' class="mer"':'')+'><td>'+x.rank+'</td><td class="l">'+s.emoji+' '+esc(s.name)+'</td><td>'+x.base+'</td><td class="l">'+m.emoji+' '+esc(m.name)+' ('+x.ms+')</td><td><b>'+x.fin+'</b></td></tr>'}).join('');
+ var tx=shareText(res);
+ var html='<div class="big">'+medal+'</div><h2 style="margin:.2rem 0">'+meR.rank+'위 / '+N+'명 · '+zone+'</h2><p style="margin:.2rem 0">내 승점 <b>'+meR.base+'</b> × 마니또 '+g.seats[meR.m].emoji+esc(g.seats[meR.m].name)+' 승점 <b>'+meR.ms+'</b> = 최종 <b>'+meR.fin+'점</b></p>'
+ +'<div class="stat"><div><b>'+score+'</b>랭킹 점수</div><div><b>'+DIFF[g.diff].n+'</b>난이도</div><div><b>'+st.streak+'연속</b>상위권(1~3위)</div></div>'
+ +(sb?'<p style="font-size:.8rem;color:var(--muted);margin:0">연속 상위권 보너스 +'+sb+' 포함</p>':'')
+ +'<div class="tw"><table><tr><th>순위</th><th>플레이어</th><th>승점</th><th>마니또(승점)</th><th>최종</th></tr>'+rows+'</table></div>'
+ +'<img id="shareImg" alt="결과 공유 카드" width="600" height="340">'
+ +'<div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap"><button class="primary" id="shareBtn" data-v="share" data-keep>📤 결과 공유</button><button data-v="save" data-keep>🖼 카드 저장</button><button id="subBtn" data-v="submit" data-keep style="display:none">🏆 랭킹 기록</button></div>'
+ +'<div style="display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:8px"><button class="primary" data-v="again">🔁 같은 설정으로 한 판 더</button><button data-v="setup">⚙ 설정 바꾸기</button><button data-v="close">닫기</button></div>';
+ var keep=function(v,b){
+  if(v==='share'){if(window.HubKit)HubKit.share(tx,b);else if(navigator.clipboard)navigator.clipboard.writeText(tx)}
+  else if(v==='save'){var cv=drawShare(res);cv.toBlob(function(bl){var a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='gem-market-result.png';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500)})}
+  else if(v==='submit')submitScore(res);
+ };
+ var p=askModal(html,keep);
+ setTimeout(function(){var im=$('shareImg');if(im)im.src=drawShare(res).toDataURL('image/png')},50);
+ setTimeout(function(){submitScore(res)},700);
+ var v=await p;chk(my);
+ setMsg('한 판 끝! 아래 랭킹에서 내 순위를 확인해 보세요.');
+ setActs([{label:'🔁 한 판 더',cls:'primary',fn:function(){startFromIntro(N,g.diff)}},{label:'⚙ 설정 바꾸기',fn:toIntro},{label:'📊 결과 다시 보기',fn:function(){reopenResult()}}]);
+ if(v==='again')startFromIntro(N,g.diff);else if(v==='setup')toIntro();
+}
+var lastHtml=null;
+function reopenResult(){/* 결과 다시 보기 */
+ if(!g||!g.result)return;
+ var r=g.result;showModal('<h2>'+r.me.rank+'위 · 랭킹 점수 '+r.score+'</h2><p>'+esc(shareText(r)).replace(/\n/g,'<br>')+'</p><img id="shareImg" alt="결과 공유 카드" width="600" height="340"><button class="primary" data-v="close">닫기</button>');
+ var im=$('shareImg');if(im)im.src=drawShare(r).toDataURL('image/png');
+ modalRes=null;modalKeep=null;
+}
+function submitScore(res){
+ if(!window.HubKit||res.submitted)return;
+ res.submitted=true;
+ var extra=res.N+'인 '+DIFF[res.diff].n+' '+res.me.rank+'위 최종'+res.me.fin;
+ HubKit.submit(res.score,extra.slice(0,40)).then(function(r){if(r&&board)board.refresh()}).catch(function(){res.submitted=false});
+}
+function shareText(r){
+ var m=r.me.rank===1?'🥇':(r.me.rank===2?'🥈':(r.me.rank===3?'🥉':(r.zone==='탈락'?'💀':'🏁')));
+ return '💎 보석 암시장 (데블스 플랜 팬 게임)\n'+m+' '+r.N+'인 · '+DIFF[r.diff].n+' → '+r.me.rank+'위 ('+r.zone+')\n최종 승점 '+r.me.fin+' = '+r.me.base+' × '+r.me.ms+' · 랭킹 점수 '+r.score+'\n'+PAGE;
+}
+function drawShare(r){
+ var c=document.createElement('canvas');c.width=600;c.height=340;var x=c.getContext('2d');
+ var gr=x.createLinearGradient(0,0,600,340);gr.addColorStop(0,'#2b3a8f');gr.addColorStop(1,'#141a45');x.fillStyle=gr;x.fillRect(0,0,600,340);
+ x.fillStyle='rgba(255,255,255,.08)';for(var i=0;i<6;i++){x.fillRect(30+i*95,265,70,50)}
+ x.fillStyle='#fff';x.font='bold 30px sans-serif';x.fillText('💎 보석 암시장',26,52);
+ x.font='15px sans-serif';x.fillStyle='#c9c3ff';x.fillText('데블스 플랜 시즌3 규칙 기반 비공식 팬 게임',28,78);
+ var m=r.me.rank===1?'🥇':(r.me.rank===2?'🥈':(r.me.rank===3?'🥉':(r.zone==='탈락'?'💀':'🏁')));
+ x.fillStyle='#ffd54a';x.font='bold 64px sans-serif';x.fillText(m+' '+r.me.rank+'위',28,160);
+ x.fillStyle='#fff';x.font='bold 24px sans-serif';x.fillText('최종 승점 '+r.me.fin+'  ('+r.me.base+' × '+r.me.ms+')',28,202);
+ x.font='18px sans-serif';x.fillStyle='#d7d3ff';x.fillText(r.N+'인 · '+DIFF[r.diff].n+' · '+r.zone+' · 랭킹 점수 '+r.score,28,236);
+ var top=r.rk.slice(0,3),gm=r.rk,yy=0;
+ x.font='14px sans-serif';x.fillStyle='#fff';
+ var line=top.map(function(t,i){var s=g.seats[t.i];return(i+1)+'위 '+s.emoji+s.name+' '+t.fin}).join('   ');
+ x.fillText(line,28,296);
+ x.fillStyle='#9d97d8';x.font='13px sans-serif';x.fillText('hoony8355.github.io/gem-market',28,324);
+ return c;
+}
+
+/* ===== 튜토리얼 ===== */
+function cw(t,n,label){return'<div class="cw">'+cardHTML(idOf(t,n),false)+(label?'<br>'+label:'')+'</div>'}
+function backW(label){return'<div class="cw">'+cardHTML(-1,false)+(label?'<br>'+label:'')+'</div>'}
+var TUT=[
+ {h:'🃏 카드는 모두 13장',b:'<p>보석 카드 11장과 폭탄 카드 2장이에요. 보석은 <b>다이아몬드 5·6, 금 4·5, 은 2·3·4, 동 1·1·2·2</b>이고, 폭탄은 <b>−6, −4</b>예요.</p><div class="row3">'+cw('D',5)+cw('D',6)+cw('G',4)+cw('G',5)+cw('S',2)+cw('S',3)+cw('S',4)+cw('C',1)+cw('C',2)+cw('B',-6)+cw('B',-4)+'</div><p>사람이 9명보다 적으면 낮은 보석부터 빼서 (플레이어 수 + 4)장만 써요. 폭탄 2장은 항상 들어갑니다.</p>'},
+ {h:'🧩 판 위의 모습',b:'<p>라운드가 시작되면 모두에게 카드 한 장씩이 뒷면으로 나뉘고, 남은 카드 중 <b>3장은 구매자 칸</b>, <b>1장은 휴지통</b>에 놓여요. 구매자 칸의 보석이 이번 라운드에 "팔리는" 보석이에요. 시작할 때 자기 카드만 확인합니다.</p><div class="row3">'+backW('구매자 1')+backW('구매자 2')+backW('구매자 3')+backW('🗑 휴지통')+'</div>'},
+ {h:'🔁 두 바퀴 교환',b:'<p>내 차례에 <b>다른 플레이어, 구매자 칸, 휴지통 중 하나</b>와 카드를 바꿔야 해요. 건너뛰기는 없어요. 한 바퀴는 선 플레이어부터 순서대로, 두 번째 바퀴는 거꾸로 돌아요. 그래서 선 플레이어가 맨 처음이면서 맨 마지막이에요.</p><p>내가 가져온 카드는 직접 볼 수 있어요. 반대로 나와 바꾼 사람은 자기 차례가 올 때까지 새 카드를 못 봐요. 누가 누구와 바꿨는지는 모두에게 보이니 잘 기억해 두세요.</p><p>🧩 <b>피스</b> 1개로 게임 중 한 번 구매자 칸/휴지통 카드 한 장을 몰래 볼 수 있어요.</p>'},
+ {h:'💰 점수 계산',b:'<p>모든 교환이 끝나면 카드를 공개해요. <b>내 보석과 같은 종류가 구매자 칸에 있으면 내 카드 숫자만큼 승점</b>, 같은 종류가 여러 장이면 <b>숫자 × 장수</b>예요. 다이아몬드로 점수를 내면 피스도 1개 받아요.</p><div class="row3">'+cw('S',4,'내 카드')+'<div style="align-self:center">+</div>'+cw('S',2,'구매자')+cw('S',3,'구매자')+cw('C',1,'구매자')+'</div><p style="text-align:center">은 4 × 구매자 칸 은 2장 = <b>+8점</b></p><div class="row3">'+cw('D',6,'내 카드')+'<div style="align-self:center">구매자에 다이아 없음 →</div><b style="align-self:center">0점</b></div>'},
+ {h:'💣 폭탄',b:'<p>폭탄을 들고 끝나면 적힌 숫자만큼 감점이에요. 폭탄을 든 사람은 <b>반드시 다른 플레이어와</b> 교환해야 하고 구매자 칸·휴지통과는 바꿀 수 없어요. 폭탄을 넘겨받은 사람은 곧 같은 처지가 돼요.</p><div class="row3">'+cw('B',-6)+cw('B',-4)+'</div><p>내 폭탄을 <b>다른 사람이 자기 차례에 가져가면 나는 그 즉시 +3점</b>이에요. 다음 라운드 선 플레이어는 <b>−6 폭탄 보유자</b>, 없으면 <b>−4 폭탄 보유자</b>, 둘 다 없으면 그대로예요.</p>'},
+ {h:'🎯 마니또',b:'<p>모두에게는 마니또가 있어요. <b>최종 승점 = 내 승점 × 내 마니또의 승점</b>이에요. 나는 <b>내가 누구의 마니또인지</b>(내 점수가 누구에게 곱해지는지)만 알고, <b>누가 내 마니또인지는 모른 채</b> 시작해요.</p><p>예) 내 승점 12, 마니또 승점 4 → 최종 48점. 내 승점 15, 마니또 승점 −3 → 최종 −45점. 둘 다 음수(−4 × −5)면 +20점이 돼요. 3라운드가 끝나면 마니또가 공개되고 최종 승점으로 순위가 정해집니다.</p>'},
+ {h:'🏁 이 사이트에서는',b:'<ul style="padding-left:1.2rem"><li>나 + 컴퓨터 3~8명 (성격이 서로 다른 동물 친구들)</li><li>시작 피스는 3개, 1라운드 선은 비공개 경매로 정해요</li><li>쉬움은 💡 힌트와 자동 기록, 어려움은 기록 없이 직접 기억</li><li>순위 1~3위 생활동, 꼴찌 탈락, 나머지 감옥동</li><li>랭킹 점수 = (max(0, 최종 승점) + 순위 보너스) × 난이도 배수</li></ul><p>준비됐나요? 쉬움 4인 연습판으로 바로 시작해 볼까요?</p>'}
+];
+async function tutorial(){
+ var i=0;
+ while(true){
+  var t=TUT[i],dots='';
+  for(var k=0;k<TUT.length;k++)dots+='<i class="'+(k===i?'on':'')+'"></i>';
+  var btn=(i>0?'<button data-v="prev">◀ 이전</button> ':'')+(i<TUT.length-1?'<button class="primary" data-v="next">다음 ▶</button>':'<button class="primary" data-v="play">▶ 4인 연습판 시작</button>')+' <button data-v="close">닫기</button>';
+  var v=await askModal('<div class="tut"><h2 style="margin:.2rem 0;text-align:center">'+t.h+'</h2>'+t.b+'</div><div class="dots">'+dots+'</div><div style="text-align:center">'+btn+'</div>');
+  if(v==='next')i++;else if(v==='prev')i--;else if(v==='play'){startFromIntro(4,'easy');return}else return;
+ }
+}
+
+/* ===== 인트로/통계 ===== */
+var cfg={n:6,d:'normal'};
+function showStats(){
+ var s=loadStats();
+ $('stG').textContent=s.games||0;$('stB').textContent=s.best||'-';$('stW').textContent=s.wins||0;$('stS').textContent=(s.streak||0)+' (최고 '+(s.bestStreak||0)+')';
+}
+function syncChips(){
+ Array.prototype.forEach.call(document.querySelectorAll('#nRow button'),function(b){b.className=(+b.getAttribute('data-n')===cfg.n)?'on':''});
+ Array.prototype.forEach.call(document.querySelectorAll('#dRow button'),function(b){b.className=(b.getAttribute('data-d')===cfg.d)?'on':''});
+ $('introTxt').textContent='나 + 컴퓨터 '+(cfg.n-1)+'명 · '+DIFF[cfg.d].n+' · 3라운드 · 한 판 약 5~10분';
+}
+function toIntro(){run++;g=null;hideModal();ui.mode='';ui.resolve=null;$('intro').style.display='';$('board').style.display='none';syncChips();try{window.scrollTo(0,0)}catch(e){}}
+function startFromIntro(n,d){cfg.n=n;cfg.d=d;syncChips();hideModal();playGame(n,d)}
+Array.prototype.forEach.call(document.querySelectorAll('#nRow button'),function(b){b.onclick=function(){cfg.n=+b.getAttribute('data-n');syncChips()}});
+Array.prototype.forEach.call(document.querySelectorAll('#dRow button'),function(b){b.onclick=function(){cfg.d=b.getAttribute('data-d');syncChips()}});
+$('startBtn').onclick=function(){startFromIntro(cfg.n,cfg.d)};
+$('tutBtn').onclick=tutorial;$('tutBtn2').onclick=tutorial;
+$('fastBtn').onclick=function(){ui.fast=!ui.fast;$('fastBtn').textContent=ui.fast?'⏩ 빠르게 ON':'⏩ 빠르게';$('fastBtn').className=ui.fast?'primary':''};
+$('quitBtn').onclick=function(){if(confirm('진행 중인 판을 그만둘까요? (기록은 저장되지 않아요)'))toIntro()};
+$('darkBtn').onclick=function(){var d=document.body.classList.toggle('dark');try{localStorage.setItem('gm_dark',d?'1':'0')}catch(e){}$('darkBtn').textContent=d?'☀️':'🌙'};
+try{var dk=localStorage.getItem('gm_dark');if(dk==='1'||(dk==null&&window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)){document.body.classList.add('dark');$('darkBtn').textContent='☀️'}}catch(e){}
+$('persList').innerHTML=PERS.map(function(p){return'<div><b>'+p.emoji+' '+p.name+'</b> <span class="pill">'+p.tag+'</span><br>'+p.desc+'</div>'}).join('');
+var board=null;
+if(window.HubKit){board=HubKit.renderBoard($('rank'),{title:'🏆 보석 암시장 랭킹',top:20});HubKit.moreGames($('more'))}
+try{(window.adsbygoogle=window.adsbygoogle||[]).push({});(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}
+$('board').style.display='none';
+showStats();syncChips();
+if(TEST)window.__gm={newGame:newGame,dealRound:dealRound,doSwap:doSwap,evalOptions:evalOptions,scoreRound:scoreRound,finalRank:finalRank,nextDealer:nextDealer,aiMove:aiMove,aiWantsPeek:aiWantsPeek,doPeek:doPeek,CARDS:CARDS,DIFF:DIFF,getG:function(){return g},setFast:function(){ui.fast=true},cfg:cfg};
+})();
+</script>
+</body>
+</html>
